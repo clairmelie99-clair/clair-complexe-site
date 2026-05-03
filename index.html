@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="ht">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clair Complexe | Studio Photo & Sound</title>
+  <meta name="description" content="Clair Complexe Studio - Sèvis foto ak son pwofesyonèl nan Cap-Haïtien, Ayiti. Photoshoot, recording, beat production, mix & master.">
+  <meta name="keywords" content="studio photo, recording, beat production, mix master, Haiti, Cap-Haïtien">
+  <meta property="og:title" content="Clair Complexe | Studio Photo & Sound">
+  <meta property="og:description" content="Sèvis foto ak son pwofesyonèl nan Ayiti.">
+  <meta property="og:image" content="images/IMG_6870.jpg">
+  <meta property="og:url" content="https://claircomplexe.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Roboto', Arial, sans-serif;
+      background: #050505;
+      color: white;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px;
+      background:
+        linear-gradient(rgba(0,0,0,.75), rgba(0,0,0,.9)),
+        radial-gradient(circle at top, #4d3900, #050505 55%);
+      padding-top: 100px;
+    }
+
+    .hero {
+      max-width: 850px;
+    }
+
+    .logo {
+      font-size: 64px;
+      font-weight: 900;
+      color: gold;
+      letter-spacing: 4px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: 42px;
+      color: #ffd700;
+      margin-bottom: 15px;
+    }
+
+    .subtitle {
+      font-size: 20px;
+      color: #ddd;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: linear-gradient(135deg, #ffd700, #b8860b);
+      color: black;
+      padding: 15px 28px;
+      border-radius: 40px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 0 25px rgba(255, 215, 0, .35);
+    }
+
+    section {
+      padding: 70px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      color: #ffd700;
+      font-size: 34px;
+      margin-bottom: 35px;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 22px;
+      
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+}
+    .gallery img {
+      width: 100%;
+      height: 320px;
+      object-fit: contain;
+      background: #000;
+      border-radius: 18px;
+      border: 1px solid rgba(255, 215, 0, 0.25);
+      box-shadow: 0 0 18px rgba(255, 215, 0, 0.12);
+      transition: transform 0.3s ease;
+}
+
+    .gallery img:hover {
+      transform: scale(1.04);
+}
+
+    .card {
+      background: #111;
+      border: 1px solid rgba(255, 215, 0, .25);
+      border-radius: 18px;
+      padding: 28px;
+      text-align: center;
+      box-shadow: 0 0 20px rgba(255, 215, 0, .08);
+    }
+
+    .card h3 {
+      color: #ffd700;
+      margin-bottom: 12px;
+      font-size: 24px;
+    }
+
+    .price {
+      color: #fff;
+      font-size: 20px;
+      font-weight: bold;
+      margin-top: 12px;
+    }
+
+    .about {
+      text-align: center;
+      color: #ddd;
+      font-size: 18px;
+      max-width: 800px;
+    }
+
+    .cta {
+      text-align: center;
+      background: #0b0b0b;
+      border-top: 1px solid rgba(255, 215, 0, .2);
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #aaa;
+      background: #000;
+      font-size: 14px;
+    }
+    #viewer {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.95);
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+}
+
+    #viewer img {
+      max-width: 90%;
+      max-height: 90%;
+      border-radius: 15px;
+}
+
+    .close {
+      position: absolute;
+      top: 20px;
+      right: 30px;
+      font-size: 40px;
+      color: gold;
+      cursor: pointer;
+}
+
+    .gallery img {
+      cursor: pointer;
+}
+
+    form input {
+      width: 80%;
+      padding: 12px;
+      border-radius: 10px;
+      border: none;
+      outline: none;
+      margin-bottom: 10px;
+}
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(0,0,0,0.9);
+      z-index: 1000;
+      padding: 10px 20px;
+      box-shadow: 0 2px 10px rgba(255, 215, 0, 0.2);
+    }
+    .nav-container {
+      max-width: 1100px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    nav .logo {
+      font-size: 32px;
+      font-weight: 900;
+      color: gold;
+      letter-spacing: 2px;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #ffd700;
+    }
+    @media (max-width: 768px) {
+      nav ul {
+        display: none;
+      }
+      .hero {
+        padding-top: 80px;
+      }
+    }
+    section {
+      animation: fadeInUp 0.8s ease-out;
+    }
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <nav>
+    <div class="nav-container">
+      <div class="logo">CC</div>
+      <ul>
+        <li><a href="#services">Sèvis</a></li>
+        <li><a href="#gallery">Travay</a></li>
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+    </div>
+  </nav>
+  <header>
+    <div class="hero">
+      <div class="logo">CC</div>
+      <h1>Clair Complexe Studio</h1>
+      <p class="subtitle">
+        Studio Photo • Recording • Beat Production • Mix & Master
+      </p>
+
+      <a class="btn" href="https://wa.me/50943403804?text=Bonjou%20mwen%20enterese%20nan%20sèvis%20Clair%20Complexe">
+        📲 Rezève sou WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <section id="services">
+    <h2>Sèvis Nou Yo</h2>
+
+    <div class="services">
+      <div class="card">
+        <h3>📸 Photoshoot</h3>
+        <p>Portrait, passport, okazyon espesyal, retouch pro.</p>
+        <div class="price">500G - 1000G</div>
+      </div>
+
+      <div class="card">
+        <h3>🎤 Recording Vocal</h3>
+        <p>Recording pwòp, vwa klè, kalite studio.</p>
+        <div class="price">3000G - 6000G</div>
+      </div>
+
+      <div class="card">
+        <h3>🎶 Beat Production</h3>
+        <p>Afro, Drill, Trap, Reggae, Compas.</p>
+        <div class="price">3000G - 15000G</div>
+      </div>
+
+      <div class="card">
+        <h3>🎚️ Mix & Master</h3>
+        <p>Son balans, fò, klè, pare pou distribisyon.</p>
+        <div class="price">Sou demann</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+  <h2>Travay Nou</h2>
+
+<div class="gallery">
+  <img src="images/IMG_6870.jpg" style="width:100%; border-radius:10px;" onclick="openViewer(this.src)" alt="Egzanp travay foto 1" loading="lazy">
+  <img src="images/IMG_9852.jpg" style="width:100%; border-radius:10px;" onclick="openViewer(this.src)" alt="Egzanp travay foto 2" loading="lazy">
+  <img src="images/IMG_6991.png" style="width:100%; border-radius:10px;" onclick="openViewer(this.src)" alt="Egzanp travay foto 3" loading="lazy">
+</div>
+
+</section>
+
+<section id="contact">
+  <h2>Pran Randevou</h2>
+
+  <form onsubmit="sendToWhatsApp(event)" class="card">
+
+    <input type="text" id="name" placeholder="Non ou" required><br><br>
+
+    <input type="text" id="service" placeholder="Sèvis (Recording, Photo...)" required><br><br>
+
+    <input type="date" id="date" required><br><br>
+
+    <button class="btn" type="submit">📲 Voye sou WhatsApp</button>
+
+  </form>
+</section>
+
+  <section class="about">
+    <h2>Poukisa Chwazi Nou?</h2>
+    <p>
+      Clair Complexe bay sèvis kreyatif ak kalite pwofesyonèl pou atis,
+      antreprenè, elèv, fanmi, ak tout moun ki bezwen yon imaj oswa son ki pi bèl.
+    </p>
+  </section>
+
+  <section class="cta">
+    <h2>Ou Bezwen Yon Sèvis?</h2>
+    <p style="margin-bottom: 25px;">Plas limite chak semèn — rezève kounya.</p>
+
+    <a class="btn" href="https://wa.me/50943403804?text=Hi!!!%20mwen%20vle%20rezève%20yon%20sèvis%20Clair%20Complexe">
+      Kontakte Nou
+    </a>
+  </section>
+
+  <section class="cta">
+    <h2>Peye / Rezève Sèvis</h2>
+    <p style="margin-bottom: 20px;">
+      Pou valide randevou a, voye peman sou MonCash oswa NatCash,
+      epi voye screenshot sou WhatsApp.
+    </p>
+
+    <a
+      class="btn"
+      href="https://wa.me/50943403804?text=Hi!!!%20mwen%20vle%20peye%20pou%20rezève%20yon%20sèvis%20Clair%20Complexe"
+    >
+      💳 Mande enfòmasyon peman
+    </a>
+  </section>
+
+  <footer>
+    © 2026 Clair Complexe / Clair Sound — Cap-Haïtien, Haiti
+  </footer>
+
+  <div id="viewer" onclick="closeViewer()">
+  <span class="close">&times;</span>
+  <img id="viewer-img" src="">
+</div>
+
+<script>
+function openViewer(src) {
+  document.getElementById("viewer").style.display = "flex";
+  document.getElementById("viewer-img").src = src;
+}
+
+function closeViewer() {
+  document.getElementById("viewer").style.display = "none";
+}
+
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape') {
+    closeViewer();
+  }
+});
+</script>
+<script>
+function sendToWhatsApp(e) {
+  e.preventDefault();
+
+  let name = document.getElementById("name").value;
+  let service = document.getElementById("service").value;
+  let date = document.getElementById("date").value;
+
+  let message = `Hi!!!, mwen se ${name}%0A
+M vle pran randevou pou: ${service}%0A
+Dat: ${date}`;
+
+  let phone = "50943403804"; // mete nimewo ou
+
+  window.open(`https://wa.me/${phone}?text=${message}`, "_blank");
+}
+</script>
+</body>
+</html>
